@@ -508,6 +508,25 @@
         <span class="sub-note">Where my work is concentrated: hands-on underwriting, original research, and theses across real estate and credit.</span>
       </h3>
 
+     <!-- FLAGSHIP: CMBS REFINANCE-RISK SCREEN -->
+      <div class="project-card flagship">
+        <span class="project-category">Credit · CMBS · Structured Finance</span>
+        <h3>CMBS Refinance-Risk Screen</h3>
+        <p>A live app that reads the monthly loan-level tape every public CMBS trust files with the SEC (Form ABS-EE, Exhibit 102) and tests whether each loan maturing in the next 24 months can still refinance at today's rates. For each loan it projects the maturity balance, sizes a new loan on DSCR, debt yield, and LTV, takes the most binding, and flags the refinance gap as Pass, Marginal, or Fail, with a stress case (+100 bp rates, -10% NOI, +50 bp cap rates). It runs on any conduit deal through live EDGAR search, file upload, or six bundled 2017 to 2018 trusts, with adjustable assumptions and cross-deal comparison. The loan tape reconciles to the trustee's 10-D to the cent; on BANK 2017-BNK9, 38% of the balance maturing by 2028 ($222.4M across 8 loans) fails.</p>
+        <div class="project-tags">
+          <span class="project-tag">CMBS</span>
+          <span class="project-tag">Structured Finance</span>
+          <span class="project-tag">Refi Risk</span>
+          <span class="project-tag">Python</span>
+          <span class="project-tag">SEC EDGAR</span>
+        </div>
+        <div class="project-links">
+          <a href="https://cmbs-refi-screen-szaman.streamlit.app/" target="_blank" class="project-link project-link-substack">Live App ↗</a>
+          <a href="CMBS_Credit_Note.pdf" target="_blank" class="project-link project-link-drive">Credit Note ↗</a>
+          <a href="https://github.com/saeedzaman-hub/cmbs-refi-screen" target="_blank" class="project-link project-link-colab">GitHub ↗</a>
+        </div>
+      </div>
+
       <!-- FLAGSHIP: MULTIFAMILY CRE DEBT UNDERWRITING MODEL -->
       <div class="project-card flagship">
         <span class="project-category">Credit · CRE Debt · Lender View</span>
@@ -810,12 +829,12 @@
   @media (prefers-reduced-motion: reduce) { .whatsnew { animation: none; transform: none; opacity: 1; } .wn-dot { animation: none; } }
 </style>
 <div class="whatsnew" id="whatsnew">
-  <a class="wn-link" href="dlr.html">
+  <a class="wn-link" href="https://cmbs-refi-screen-szaman.streamlit.app/" target="_blank">
     <span class="wn-dot"></span>
     <span class="wn-body">
       <span class="wn-eyebrow">New Work</span>
-      <span class="wn-title">Digital Realty (DLR) Pitch</span>
-      <span class="wn-sub">Full deck, model &amp; thesis →</span>
+      <span class="wn-title">CMBS Refinance-Risk Screen</span>
+      <span class="wn-sub">Live app on SEC loan tapes →</span>
     </span>
   </a>
   <button class="wn-close" aria-label="Dismiss" onclick="dismissWhatsNew(event)">×</button>
